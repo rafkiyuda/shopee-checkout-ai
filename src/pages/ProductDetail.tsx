@@ -1,11 +1,10 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { ArrowLeft, Share2, MoreVertical, ShieldCheck, Truck, MessageCircle, ShoppingCart, ChevronRight } from 'lucide-react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import './ProductDetail.css';
 
 export default function ProductDetail() {
   const navigate = useNavigate();
-  const { id } = useParams();
 
   // Scroll to top on mount
   useEffect(() => {

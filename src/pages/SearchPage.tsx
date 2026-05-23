@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowLeft, Search, Camera, Filter, Star, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import './SearchPage.css';

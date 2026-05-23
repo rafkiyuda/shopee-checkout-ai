@@ -1,5 +1,5 @@
-import React, { useEffect } from 'react';
-import { ArrowLeft, MapPin, ShieldCheck, ChevronRight, Store } from 'lucide-react';
+import { useEffect } from 'react';
+import { ArrowLeft, MapPin, ShieldCheck, Store } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import './CheckoutPage.css';
 
